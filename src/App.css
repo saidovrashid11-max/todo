@@ -1,0 +1,255 @@
+﻿body {
+  margin: 0;
+  font-family: Inter, Arial, sans-serif;
+  background: radial-gradient(circle at top, #1e293b 0%, #0f172a 55%, #020617 100%);
+  color: #f8fafc;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+.navbar {
+  padding: 20px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(15, 23, 42, 0.95);
+  border-bottom: 1px solid rgba(148, 163, 184, 0.12);
+}
+
+.navbar h2 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.navbar button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 12px;
+  background: #ef4444;
+  color: white;
+  cursor: pointer;
+}
+
+.add-box {
+  max-width: 1200px;
+  margin: 20px auto;
+  padding: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(15, 23, 42, 0.92);
+  border-radius: 24px;
+  box-shadow: 0 20px 80px rgba(15, 23, 42, 0.4);
+}
+
+.add-group {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(220px, 1fr));
+  gap: 14px;
+  flex: 1;
+}
+
+.add-box input,
+.login-box input,
+.add-box select {
+  padding: 16px 18px;
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  border-radius: 16px;
+  background: #0f172a;
+  color: #e2e8f0;
+}
+
+.add-box button,
+.login-box button,
+.demo-button {
+  padding: 16px 20px;
+  border: none;
+  border-radius: 16px;
+  background: #22c55e;
+  color: #0f172a;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.demo-info {
+  color: #cbd5e1;
+  font-size: 0.95rem;
+  margin-bottom: 10px;
+}
+
+.demo-buttons {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(100px, 1fr));
+  gap: 10px;
+  width: 100%;
+  margin-bottom: 14px;
+}
+
+.demo-button {
+  background: #38bdf8;
+  color: #020617;
+}
+
+.empty-column {
+  margin-top: 10px;
+  padding: 16px;
+  border-radius: 18px;
+  background: rgba(148, 163, 184, 0.08);
+  color: #cbd5e1;
+  font-size: 0.95rem;
+  text-align: center;
+}
+
+.user-role {
+  margin-top: 6px;
+  font-size: 0.9rem;
+  color: #94a3b8;
+}
+
+.board {
+  max-width: 1200px;
+  margin: 0 auto 40px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(280px, 1fr));
+  gap: 20px;
+  padding: 0 24px 24px;
+}
+
+.column {
+  background: rgba(15, 23, 42, 0.95);
+  border: 1px solid rgba(148, 163, 184, 0.12);
+  border-radius: 24px;
+  padding: 22px;
+  min-height: 520px;
+  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.35);
+}
+
+.column h2 {
+  margin: 0 0 16px;
+  font-size: 1.15rem;
+}
+
+.task {
+  background: #111827;
+  padding: 18px;
+  border-radius: 22px;
+  margin-bottom: 16px;
+  border: 1px solid rgba(148, 163, 184, 0.12);
+}
+
+.task-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.task h3 {
+  margin: 0 0 10px;
+  font-size: 1.05rem;
+}
+
+.task p {
+  margin: 0 0 12px;
+  color: #cbd5e1;
+  line-height: 1.6;
+}
+
+.badge {
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: #334155;
+  color: #f8fafc;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.task-meta {
+  margin-bottom: 12px;
+  display: grid;
+  gap: 6px;
+  color: #cbd5e1;
+  font-size: 0.92rem;
+}
+
+.task-note {
+  margin-bottom: 12px;
+  padding: 10px 14px;
+  border-radius: 16px;
+  background: rgba(59, 130, 246, 0.12);
+  color: #bfdbfe;
+  font-size: 0.9rem;
+}
+
+.task-actions {
+  display: grid;
+  gap: 10px;
+}
+
+.task-action,
+.task-delete {
+  width: 100%;
+  padding: 12px 16px;
+  border: none;
+  border-radius: 14px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.task-action {
+  background: #3b82f6;
+  color: white;
+}
+
+.task-delete {
+  background: #ef4444;
+  color: white;
+}
+
+.login {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-box {
+  width: min(420px, 90vw);
+  padding: 40px;
+  border-radius: 28px;
+  background: rgba(15, 23, 42, 0.98);
+  box-shadow: 0 24px 80px rgba(15, 23, 42, 0.4);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.login-box h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+.login-error {
+  margin-top: 8px;
+  color: #fecaca;
+  background: rgba(248, 113, 113, 0.14);
+  padding: 12px 14px;
+  border-radius: 12px;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 900px) {
+  .board {
+    grid-template-columns: 1fr;
+  }
+
+  .add-group {
+    grid-template-columns: 1fr;
+  }
+}
